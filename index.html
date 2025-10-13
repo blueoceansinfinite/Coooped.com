@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coooped - Swap Skills With Your Neighbors</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom colors to be used with Tailwind */
+        .bg-brand-teal { background-color: #14B8A6; }
+        .hover\:bg-brand-teal-dark:hover { background-color: #0F766E; }
+        .text-brand-teal { color: #14B8A6; }
+        .bg-brand-yellow { background-color: #FBBF24; }
+        .text-brand-yellow { color: #FBBF24; }
+        .border-brand-teal { border-color: #14B8A6; }
+        .ring-brand-yellow-focus:focus { ring-color: #FBBF24; }
+        .bg-yellow-light { background-color: #FFFBEB; } /* Lighter yellow for backgrounds */
+
+
+        /* Smooth scroll behavior */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header & Navigation --><header id="header" class="bg-white/80 backdrop-blur-md shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Logo --><a href="#" class="text-2xl font-bold text-brand-teal flex items-center">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 mr-2" viewBox="0 0 20 20" fill="currentColor">
+                  <path d="M10 12a2 2 0 100-4 2 2 0 000 4z" />
+                  <path fill-rule="evenodd" d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.022 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z" clip-rule="evenodd" />
+                </svg>
+                Coooped
+            </a>
+
+            <!-- Desktop Menu --><div class="hidden md:flex items-center space-x-8">
+                <a href="#about" class="text-gray-600 hover:text-brand-teal transition-colors duration-300">Why Coooped?</a>
+                <a href="#how-it-works" class="text-gray-600 hover:text-brand-teal transition-colors duration-300">How It Works</a>
+                <a href="#faq" class="text-gray-600 hover:text-brand-teal transition-colors duration-300">FAQ</a>
+            </div>
+
+            <!-- CTA Button (Desktop) --><a href="#signup" class="hidden md:block bg-brand-teal text-white font-semibold px-5 py-2 rounded-lg shadow-md hover:bg-brand-teal-dark transition-all duration-300 transform hover:scale-105">
+                Join the Beta
+            </a>
+
+            <!-- Mobile Menu Button --><button id="mobile-menu-button" class="md:hidden text-gray-700 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </nav>
+        
+        <!-- Mobile Menu --><div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="#about" class="block py-2 text-gray-600 hover:text-brand-teal">Why Coooped?</a>
+            <a href="#how-it-works" class="block py-2 text-gray-600 hover:text-brand-teal">How It Works</a>
+            <a href="#faq" class="block py-2 text-gray-600 hover:text-brand-teal">FAQ</a>
+            <a href="#signup" class="block mt-4 bg-brand-teal text-white text-center font-semibold px-5 py-2 rounded-lg shadow-md hover:bg-brand-teal-dark">Join the Beta</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section --><section class="relative bg-yellow-light pt-20 pb-24 sm:pt-24 sm:pb-32">
+            <div class="absolute inset-0 overflow-hidden">
+                <div class="absolute top-0 left-0 w-96 h-96 bg-brand-yellow/20 rounded-full -translate-x-1/3 -translate-y-1/3 blur-3xl"></div>
+                <div class="absolute bottom-0 right-0 w-96 h-96 bg-brand-teal/20 rounded-full translate-x-1/3 translate-y-1/3 blur-3xl"></div>
+            </div>
+            <div class="container mx-auto px-6 text-center relative">
+                <h1 class="text-4xl md:text-6xl font-extrabold text-gray-900 leading-tight">
+                    Swap Skills. <span class="text-brand-teal">Meet Neighbors.</span>
+                </h1>
+                <p class="mt-6 max-w-2xl mx-auto text-lg md:text-xl text-gray-600">
+                    Learn guitar from a neighbor, and teach them how to bake in return. Coooped is your community's skill exchange platform, built on cashless bartering.
+                </p>
+                <div class="mt-10">
+                    <a href="#signup" class="bg-brand-teal text-white font-bold text-lg px-8 py-4 rounded-lg shadow-xl hover:bg-brand-teal-dark transition-all duration-300 transform hover:scale-105">
+                        Start Swapping
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- "How It Works" Section --><section id="how-it-works" class="py-20 bg-brand-yellow/10"> <!-- Changed background here --><div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900">Find your perfect skill match</h2>
+                    <p class="mt-4 text-lg text-gray-600">Learning from your community is simple.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-10">
+                    <!-- Step 1 --><div class="text-center p-8 bg-white rounded-xl shadow-lg transition-transform transform hover:-translate-y-2">
+                        <div class="flex items-center justify-center h-16 w-16 mx-auto bg-brand-yellow/20 rounded-full mb-6">
+                            <svg class="w-8 h-8 text-brand-yellow" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Create Your Profile</h3>
+                        <p class="text-gray-600">List the skills you can teach and the new skills you're eager to learn.</p>
+                    </div>
+                    <!-- Step 2 --><div class="text-center p-8 bg-white rounded-xl shadow-lg transition-transform transform hover:-translate-y-2">
+                        <div class="flex items-center justify-center h-16 w-16 mx-auto bg-brand-yellow/20 rounded-full mb-6">
+                            <svg class="w-8 h-8 text-brand-yellow" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Discover & Match</h3>
+                        <p class="text-gray-600">Browse profiles of your neighbors and find the perfect person to trade skills with.</p>
+                    </div>
+                    <!-- Step 3 --><div class="text-center p-8 bg-white rounded-xl shadow-lg transition-transform transform hover:-translate-y-2">
+                        <div class="flex items-center justify-center h-16 w-16 mx-auto bg-brand-yellow/20 rounded-full mb-6">
+                            <svg class="w-8 h-8 text-brand-yellow" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Swap & Learn</h3>
+                        <p class="text-gray-600">Connect to arrange a skill swap. Start learning, teaching, and building community.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features/Benefits Section --><section id="about" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="pr-8">
+                        <span class="text-brand-teal font-semibold">WHY COOOPED?</span>
+                        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-2">The skill you want to learn is just next door.</h2>
+                        <p class="mt-4 text-lg text-gray-600">Unlock the hidden talents in your neighborhood. Coooped connects you with local experts willing to trade their knowledge. It's a fun, free way to learn something new and strengthen your community bonds.</p>
+                        <ul class="mt-6 space-y-4">
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-brand-teal mr-3 flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                                <span><strong class="text-gray-800">Skill Matching:</strong> Our platform helps you find neighbors whose skills and learning goals align with yours.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-brand-teal mr-3 flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                                <span><strong class="text-gray-800">Cashless Bartering:</strong> Trade your talents without spending a dime. It’s all about sharing and mutual growth.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-brand-teal mr-3 flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                                <span><strong class="text-gray-800">Build Community:</strong> Get to know the amazing people around you through shared interests and learning.</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="relative h-96">
+                        <div class="absolute w-full h-full bg-brand-yellow rounded-2xl transform -rotate-3"></div>
+                        <div class="absolute w-full h-full bg-brand-teal rounded-2xl transform rotate-3 flex items-center justify-center p-8">
+                            <p class="text-3xl font-bold text-white text-center leading-relaxed">"And most of all – neighbors are awesome. Well, most."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section --><section id="faq" class="py-20 bg-brand-yellow/5"> <!-- Changed background here --><div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900">Frequently Asked Questions</h2>
+                    <p class="mt-4 text-lg text-gray-600">Have questions? We have answers.</p>
+                </div>
+                <div class="max-w-3xl mx-auto space-y-4">
+                    <div class="bg-white p-5 rounded-lg shadow-md" x-data="{ open: false }">
+                        <button @click="open = !open" class="w-full flex justify-between items-center text-left text-lg font-semibold">
+                            <span>What if I don't have a "skill" to offer?</span>
+                            <svg class="w-5 h-5 transition-transform" :class="{ 'transform rotate-180': open }" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div x-show="open" x-transition class="mt-4 text-gray-600">
+                            <p>Everyone has something to share! From baking and gardening to speaking another language or fixing a leaky faucet. You'd be surprised what your neighbors are looking to learn.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white p-5 rounded-lg shadow-md" x-data="{ open: false }">
+                        <button @click="open = !open" class="w-full flex justify-between items-center text-left text-lg font-semibold">
+                            <span>How does a skill swap work?</span>
+                            <svg class="w-5 h-5 transition-transform" :class="{ 'transform rotate-180': open }" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div x-show="open" x-transition class="mt-4 text-gray-600">
+                            <p>Once you match with a neighbor, you can chat to agree on the terms. For example, one hour of guitar lessons in exchange for one hour of gardening help. It's flexible and up to you and your neighbor to decide!</p>
+                        </div>
+                    </div>
+                    <div class="bg-white p-5 rounded-lg shadow-md" x-data="{ open: false }">
+                        <button @click="open = !open" class="w-full flex justify-between items-center text-left text-lg font-semibold">
+                            <span>Is Coooped free?</span>
+                            <svg class="w-5 h-5 transition-transform" :class="{ 'transform rotate-180': open }" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div x-show="open" x-transition class="mt-4 text-gray-600">
+                            <p>Yes, Coooped is free for all neighbors. Our mission is to build stronger communities through sharing, not to charge for connections.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Section --><section id="signup" class="py-20 bg-brand-teal">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-white">Your neighborhood awaits.</h2>
+                <p class="mt-4 max-w-2xl mx-auto text-lg text-white/90">Be the first to bring a skill-sharing community to your block. Sign up for early access today.</p>
+                <div class="mt-8 max-w-md mx-auto">
+                    <form id="signup-form" class="flex flex-col sm:flex-row gap-3">
+                        <input type="email" id="email-input" required placeholder="Enter your email" class="w-full px-5 py-3 rounded-lg text-gray-800 focus:outline-none focus:ring-2 ring-brand-yellow-focus ring-offset-2 ring-offset-brand-teal">
+                        <button type="submit" class="bg-brand-yellow text-gray-900 font-bold px-8 py-3 rounded-lg shadow-md hover:bg-yellow-400 transition-colors duration-300">Get Early Access</button>
+                    </form>
+                    <div id="success-message" class="hidden mt-4 text-white font-semibold bg-white/20 p-3 rounded-lg">
+                        Thanks for signing up! Check your email for a welcome message.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    
+    <!-- Footer --><footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="md:flex justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <h4 class="text-2xl font-bold">Coooped</h4>
+                    <p class="text-gray-400 mt-2">Connecting neighbors, one skill at a time.</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white">About</a>
+                    <a href="#" class="text-gray-400 hover:text-white">Contact</a>
+                    <a href="#" class="text-gray-400 hover:text-white">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-white">Press Kit</a>
+                </div>
+            </div>
+            <hr class="border-gray-700 my-8">
+            <p class="text-center text-gray-500">&copy; 2025 Coooped Private Limited. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- AlpineJS for interactivity --><script src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        const mobileLinks = mobileMenu.getElementsByTagName('a');
+        for (let link of mobileLinks) {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        }
+        
+        // Handle form submission
+        const signupForm = document.getElementById('signup-form');
+        const successMessage = document.getElementById('success-message');
+        const emailInput = document.getElementById('email-input');
+        
+        signupForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            // In a real app, you would send this to a server
+            if (emailInput.value) {
+                signupForm.classList.add('hidden');
+                successMessage.classList.remove('hidden');
+            }
+        });
+    </script>
+</body>
+</html>
+
